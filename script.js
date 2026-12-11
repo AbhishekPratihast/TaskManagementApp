@@ -13,7 +13,7 @@ class PomodoroApp {
         this.requestNotificationPermission();
         this.setupOfflineSupport();
     }    
-    initializeData() { 
+    initializeData() {  
         // Timer state
         this.timerInterval = null;
         this.isRunning = false;
